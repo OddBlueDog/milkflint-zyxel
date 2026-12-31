@@ -1,5 +1,10 @@
 # MilkFlint 0.34a for the Zyxel EX5601-T0 / T-56
 
+> [!IMPORTANT]
+> **Outdated**, from October: it doesn't have the security fixes of later
+> versions, and it's the last one for the stock layout. The newest is on the
+> [Releases page](https://github.com/OddBlueDog/milkflint-zyxel/releases).
+
 > [!CAUTION]
 > Untested and experimental: flashing one of these could brick your router.
 > Read the [main README](../README.md) first, and only flash one if you have

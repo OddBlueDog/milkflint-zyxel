@@ -1,5 +1,10 @@
 # MilkFlint 0.33a for the Zyxel EX5601-T0 / T-56
 
+> [!IMPORTANT]
+> **Outdated**, from October: it doesn't have the security fixes of later
+> versions, and it's replaced by 0.34a. The newest is on the
+> [Releases page](https://github.com/OddBlueDog/milkflint-zyxel/releases).
+
 Replaced by [0.34a](../milkflint-0.34a/), which fixes the debug recorder
 (the Logs page's debug counters): flash that one instead.
 
